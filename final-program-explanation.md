@@ -1,4 +1,4 @@
-## '내 돈 아이갚니?' 게임과 개발 목표를 소개합니다
+## Description/Goal of "Nae Don AiGapNi?" 
 ![beggar frog](http://post.phinf.naver.net/MjAxNzA0MjFfMTIx/MDAxNDkyNzYwNzg3MTg2.e13d9fiuCnSzPx99Y4axpDPz23_8dlsWeaYyRd0fvJog.BBf1Dvvxxa-t7HxuXkZSHTkSPlfgBMIJ6WJ-Vb0AQ7sg.JPEG/ICsZZ1TLe5QLttRBcT7W849OxD4I.jpg)  
 저희는 지루하고 안정적인 일상에서 벗어나, 돈 때문에 힘겹게 살아가는 색다른 경험과, 컴퓨터 네트워크에 관한 지식을 익힐 기회를 제공해 드리기 위해 게임 '내 돈 아이갚니?'를 개발하게 되었습니다. 당신은 약간의 대출을 받은 상태로 현금을 가지고, 계속 생활비로 돈이 나가는 상황에서 생존을 위해 힘겹게 살아가야 하는 세상으로 가게 될 것입니다. 일을 해서 돈을 벌고(현실에서의 컴퓨터 네트워크 관련 지식을 뽐내는 데도 큰 도움이 될 것입니다!), 힘겹게 번 돈으로 도박장에서 일확천금을 노려 보고, 배고픔, 절망, 사채업자에게 쫓겨 가며 안정적인 삶을 위한 투쟁을 시작하세요!
 
