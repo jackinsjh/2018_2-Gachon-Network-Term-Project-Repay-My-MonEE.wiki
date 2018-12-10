@@ -24,6 +24,21 @@ At first, the user enters the server's IP, then logs in or signs up. After that,
 First, the ID and password of all users who joined the server are saved in ID_PW_List.dat file. The cash, loan amount, and parameters of each user are also saved as dat files on server's side. And the server reads or edits them if necessary.
 And when you run a server, the thread that manages the server connection of new clients creates new sockets and threads every time a new client arrives, that thread handles the client's requests. They also checks if login is valid, and a number of requests such as updating, querying, saving, etc. will be processed by threads assembled by this server class.
 
+## Progress of the game
+![progress](https://user-images.githubusercontent.com/43871679/49737788-0ceca580-fcd1-11e8-8705-78171687796d.png)  
+1. The user logs in, if he doesn't have an account, then he can sign up and make a new account
+2. The user logged in, the user starts with 5000 thousands won cash and debt, 100 of Zhang Chen's patience, and 100 of satiety parameter
+3. The user can choose where to go everyday. Spending a day is continuously repeated.
+* If you go to the casino, then you can play a blackjack game there. you may earn some money or lose some money according to your betting amount and game result.
+* If you go to the bank, you can repay to or borrow some money from Zhang Chen.
+* If you go to the company, you will solve some quizzes. If your answer is wrong, then the program will display some explanations. You can earn some money depending on the number of correct answers.
+4. When a day ends--
+* You spend 50 thousand won for your daily expenditure. If you cannot pay for it, then your satiety parameter will decrease by 10.
+* If you have any remaining loan, then Zhang Chen's patience will decrease by 5 every day.
+* If your satiety parameter drops below 0, then game overs - you died of hunger.
+* If Zhang Chen's patience drops below 0, then game overs - angry Zhang Chen hurt you.
+* You can choose if you would save your game
+
 ## Key Features
 ![features](https://user-images.githubusercontent.com/43871679/49724253-37783780-fcac-11e8-9159-199171ef41b2.PNG)  
 * Through sign-up and login, the server stores game progress information by account. So users, on any PC, if they know their ID and password and can access the server computer, can call up their information and play games from anywhere.
