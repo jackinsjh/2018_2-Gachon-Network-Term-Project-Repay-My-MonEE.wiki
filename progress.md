@@ -1,17 +1,31 @@
 ## 10/2
-* 여러 후보 개발 프로그램들 중 도둑잡기 게임 제작 결정
-* 로그인, 다시보기, 채팅 등의 각종 유용한 기능들을 추림
+* Decided to make the "Catch the thief" game
+* Selected many useful functions to implement like logging in, review and chatting
 ## 10/5
-* 제작하는 게임을 블랙잭으로 변경 - 도둑잡기는 너무 단순하다고 판단됨
-* 1st proposal의 ppt 제작
+* Changed to make a BlackJack game instead of "Catch the thief" game - Thief game is too simple
+* Made PPT of 1st proposal
 ## 10/11
-* 1st proposal 발표
-* 제작하는 게임을 SIEGE(공방 개념을 가진 커스텀 룰 카드 게임)로 변경 - 프로포절에서 블랙잭의 참신성 부족을 지적받음
+* 1st proposal presentation
+* BlackJack lacks of novelty, so we changed to make a game SIEGE(custom-rule card game with attacker and defender)
 ## 10/16
-* TA 미팅
-* 시험 기간으로 인한 일시적 개발 중지
+* TA meeting
+* Temporary stop of development because of the exams
 ## 10/22
-* 교수님 면담
+* Professor meeting
 ## 10/27
-* 제작하는 게임을 '내 돈 아이갚니?' 육성 게임으로 변경 - 이전 SIEGE게임에서 룰의 난해함을 지적받음 + 참신한 아이디어 추가
-* 블랙잭 게임 모듈과 게임 프로토타입 버전의 제작 개시
+* Changed to make a game "Nae Don AiGapNi?" - SIEGE's rule is too difficult, and need to add some more novelty
+* Start to make BlackJack game
+* Start to make the prototype body of the game
+## 11/16
+* Game body/networks parts prototype is made in CLI mode
+* Working on BlackJack game
+## 11/30
+* Improving game body/network parts based on the prototype
+* BlackJack game is complete - However, debug is needed for this one
+## 12/2
+* BlackJack debuging completed, merged the program body and the blackjack game
+## 12/5
+* Finished the game body/network parts.
+* Start implementing GUI on the game.
+## 12/10
+* Game making completed.
