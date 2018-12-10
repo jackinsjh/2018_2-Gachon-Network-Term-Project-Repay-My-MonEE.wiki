@@ -1,9 +1,10 @@
 ## Description of "Nae Don AiGapNi?" 
-![beggar frog](http://post.phinf.naver.net/MjAxNzA0MjFfMTIx/MDAxNDkyNzYwNzg3MTg2.e13d9fiuCnSzPx99Y4axpDPz23_8dlsWeaYyRd0fvJog.BBf1Dvvxxa-t7HxuXkZSHTkSPlfgBMIJ6WJ-Vb0AQ7sg.JPEG/ICsZZ1TLe5QLttRBcT7W849OxD4I.jpg)  
+![description](https://user-images.githubusercontent.com/43871679/49723182-a4d69900-fca9-11e8-933b-15996e1654cc.PNG)  
 저희는 지루하고 안정적인 일상에서 벗어나, 돈 때문에 힘겹게 살아가는 색다른 경험과, 컴퓨터 네트워크에 관한 지식을 익힐 기회를 제공해 드리기 위해 게임 '내 돈 아이갚니?'를 개발하게 되었습니다. 당신은 약간의 대출을 받은 상태로 현금을 가지고, 계속 생활비로 돈이 나가는 상황에서 생존을 위해 힘겹게 살아가야 하는 세상으로 가게 될 것입니다. 일을 해서 돈을 벌고(현실에서의 컴퓨터 네트워크 관련 지식을 뽐내는 데도 큰 도움이 될 것입니다!), 힘겹게 번 돈으로 도박장에서 일확천금을 노려 보고, 배고픔, 절망, 사채업자에게 쫓겨 가며 안정적인 삶을 위한 투쟁을 시작하세요!
 The main character of this game is a poor guy, lent much money from a savage loan shark, Zhang Chen. you must quickly repay the loan to Zhang Chen, who is getting angrier and angrier as time passes. And to pay for your character's daily expenditure, you can make money buy working on a company, or go to a casino to try to strike it rich. Your goal is to repay all the debt and make much money by doing those things.
 
 ## Development goal
+![goal](https://user-images.githubusercontent.com/43871679/49723428-1e6e8700-fcaa-11e8-8338-04791e29750a.PNG)  
 We made this game so that you can learn some knowledge of computer networks and have fun at the same time.
 When you work in the company, you have to solve some quizzes related to computer networks. If you answer correctly, you can get some money, however, if you fail, then an explanation appears and you cannot get money for that one...sadly.
 And by making another choice of getting money, the blackjack game, we made this game instructional and fun.
@@ -14,7 +15,18 @@ And by making another choice of getting money, the blackjack game, we made this 
 * Bae Tae Won 201533647 gerrard1283@naver.com
 * Kwan Sun Wan 201735807 phsons@naver.com
 
-## 주요 컨텐츠
+## Structure and Process
+![structure](https://user-images.githubusercontent.com/43871679/49723541-62fa2280-fcaa-11e8-8cca-b9eaf0793b96.PNG)  
+There are 3 classes on our program, GameClient, BlackJack, GameServer. On client's side, there should be GameClient and BlackJack, and on server's side, there should be GameServer.
+* GameClient : The main class which proceed the game on the user's side.  
+At first, the user enters the server's IP, then logs in or signs up. After that, proceed the game. When communication between client and server is needed when changing/refering user parameters or saving game, the GameClient sends the request by the pre-defined protocol and get the answer from server.
+* BlackJack : The Blackjack class is called when a game client plays a blackjack game, and it plays a blackjack game and returns the results of the game back.
+* GameServer : GameServer class does many kinds of things with user information.
+First, the ID and password of all users who joined the server are saved in ID_PW_List.dat file. The cash, loan amount, and parameters of each user are also saved as dat files on server's side. And the server reads or edits them if necessary.
+And when you run a server, the thread that manages the server connection of new clients creates new sockets and threads every time a new client arrives, that thread handles the client's requests. They also checks if login is valid, and a number of requests such as updating, querying, saving, etc. will be processed by threads assembled by this server class.
+
+## Key Features
+![features](https://user-images.githubusercontent.com/43871679/49724253-37783780-fcac-11e8-9159-199171ef41b2.PNG)  
 * 회원가입, 로그인을 통해서 게임 진행 정보를 보존 가능합니다.
 * 당신은 약간의 대출을 받은 상태로 약간의 현금으로 게임을 시작하게 됩니다. 당신에게는 허기, 현금, 정신건강 등의 각종 지표가 있습니다.
 * 매일 생활비가 나가게 되니, 가만히 있으면 결국 굶게 될 겁니다. 돈을 벌어 오세요!
